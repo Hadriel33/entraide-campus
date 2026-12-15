@@ -4,6 +4,7 @@
 
 ## Avant de commencer (la veille au plus tard, sans toucher au code)
 - [ ] Lancer `supabase/demo/rafraichir-demo.sql` dans l'éditeur SQL : les post-its de démo expirent, sans ça le tableau est vide. Il donne aussi une étape de suivi aux échanges de démo (Colette livreuse et Historique remplis).
+- [ ] Puis lancer `supabase/demo/mon-compte-demo.sql` : le compte de Hadriel montre tout (post-its, demandes à accepter en direct, discussions dont une de groupe à 4, stickers, suivi « c'est livré » qui attend « Bien reçu », avis, réactions, salons, invitation de groupe à rejoindre). Les photos s'ajoutent ensuite depuis l'appli (Modifier > Photo) sur 2 ou 3 de ses post-its.
 - [ ] Deux comptes ouverts dans **deux navigateurs** (pas deux onglets du même : sinon, même session) :
   - **Sam** (photographe) : son CV PDF prêt sur le bureau, son post-it « Portraits pro pour ton LinkedIn » publié **avec une photo**.
   - **Léa** (organise le gala de son asso) : connectée, sur le tableau.
